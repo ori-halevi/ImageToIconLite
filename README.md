@@ -1,5 +1,4 @@
 ﻿# ImageToIconLite
-
 <div align="center">
   <img src="Resources/ImageToIconLite.png" alt="ImageToIconLite Logo" width="200"/>
   
@@ -8,6 +7,7 @@
   [![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
   [![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)](https://docs.microsoft.com/en-us/dotnet/csharp/)
   [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+  [![Release](https://img.shields.io/github/v/release/ori-halevi/ImageToIconLite?style=flat)](https://github.com/ori-halevi/ImageToIconLite/releases)
 </div>
 
 ---
@@ -29,11 +29,26 @@
 
 ## 🚀 Installation
 
-### System Requirements
-- .NET 6.0 or newer
+### Option 1: Download Pre-built Release (Recommended)
+
+**The easiest way to use ImageToIconLite is to download the pre-compiled executable:**
+
+1. Go to the [Releases page](https://github.com/ori-halevi/ImageToIconLite/releases)
+2. Download the latest release (`ImageToIconLite.exe` file)
+3. Run `ImageToIconLite.exe`
+
+✅ **No installation or .NET SDK required!** The release includes all necessary dependencies.
+
+### Option 2: Build from Source
+
+If you want to build the project yourself or contribute to development:
+
+#### System Requirements
+- .NET 6.0 SDK or newer
 - Windows (due to `System.Drawing` usage)
 
-### Download and Run
+#### Steps
+
 1. Clone the repository:
 ```bash
 git clone https://github.com/ori-halevi/ImageToIconLite.git
@@ -50,13 +65,17 @@ dotnet build
 dotnet run
 ```
 
-Alternatively, run the EXE file directly after building.
+Or build a release version:
+```bash
+dotnet publish -c Release -r win-x64 --self-contained
+```
 
 ---
 
 ## 💻 Usage
 
 ### Step 1: Launch the Application
+
 Run the application and it will display a welcome header:
 
 ```
@@ -66,7 +85,9 @@ Run the application and it will display a welcome header:
 ```
 
 ### Step 2: Enter Image Path
+
 Enter the full path to the image file you want to convert:
+
 ```
 Enter the full path to the image file:
 > C:\Users\YourName\Pictures\logo.png
@@ -75,23 +96,25 @@ Enter the full path to the image file:
 💡 **Tip**: You can drag and drop the file into the console window
 
 ### Step 3: Choose Icon Size
+
 Select the desired size from the list:
+
 ```
 ➤ Choose the icon size:
-
   [1] 16x16
   [2] 32x32
   [3] 48x48
   [4] 64x64
   [5] 128x128
   [6] 256x256
-
 Your choice:
 > 5
 ```
 
 ### Step 4: Get the Result
+
 The application will create the icon file in the same folder as the original image:
+
 ```
 ✔ Icon successfully saved to:
 C:\Users\YourName\Pictures\logo.ico
@@ -111,9 +134,11 @@ C:\Users\YourName\Pictures\logo.ico
 ## 📝 Technical Details
 
 ### Aspect Ratio Preservation
+
 The software automatically calculates the correct scaling ratio to keep the image proportional. The image is centered on a transparent background at the chosen icon size.
 
 ### ICO Format
+
 Icons are saved in PNG format embedded within a standard ICO structure, ensuring full Windows compatibility and transparency support.
 
 ---
