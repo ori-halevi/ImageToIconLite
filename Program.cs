@@ -1,6 +1,5 @@
 ﻿using System.Drawing;
 using System.Drawing.Imaging;
-using static System.Net.Mime.MediaTypeNames;
 using Image = System.Drawing.Image;
 
 // Enable ANSI escape sequences (colors)
